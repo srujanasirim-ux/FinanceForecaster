@@ -1,0 +1,23 @@
+[
+    {
+        "Ticker": "AAPL",
+        "Model MAE": 3.4740606453444594,
+        "Model RMSE": 4.482335959319141,
+        "Baseline MAE": 3.453955011053401,
+        "Baseline RMSE": 4.4701780241527675
+    },
+    {
+        "Ticker": "MSFT",
+        "Model MAE": 6.932224855868386,
+        "Model RMSE": 9.030836743595698,
+        "Baseline MAE": 7.123300741007034,
+        "Baseline RMSE": 9.171906026499453
+    },
+    {
+        "Ticker": "TSLA",
+        "Model MAE": 8.737755828878441,
+        "Model RMSE": 12.26306296930207,
+        "Baseline MAE": 8.590110694969098,
+        "Baseline RMSE": 12.168158613267963
+    }
+]
